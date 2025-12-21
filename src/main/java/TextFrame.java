@@ -79,7 +79,8 @@ public class TextFrame {
                 frame,
                 "A gift for my love!\n" +
                 "Text editor that creates a word poem!\n" +
-                "Two options - completely random + more structured",
+                "Two options - completely random + more structured\n" +
+                "Created by Noah de Beus",
                 "About :)",
                 JOptionPane.PLAIN_MESSAGE
         );
@@ -112,7 +113,7 @@ public class TextFrame {
     private void exitWindow(JFrame frame) {
         Object[] options = {"Confirm Exit and Continue", "Cancel Exit"};
         int n = JOptionPane.showOptionDialog(frame,
-                "Careful - all windows will close and all unsaved progress will be lost",
+                "Careful - all windows will close and unsaved progress will be lost",
                 "Exiting...",
                 JOptionPane.YES_NO_OPTION,
                 JOptionPane.QUESTION_MESSAGE,
@@ -123,6 +124,8 @@ public class TextFrame {
             System.exit(0);
         }
     }
+
+
 
     private void createRandom() {
 
